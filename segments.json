@@ -1,3 +1,29 @@
 {
-  "segments": []
+  "segments": [
+    {
+      "filename": "tgseg_00000.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB25rFChAIE3TsYDMvj6qxskNmo7IQwACMiwAArSzoVSlE0DmLMjYgj0E"
+    },
+    {
+      "filename": "tgseg_00001.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB29rFChCUPnGGcp5ZZKpM_9psAaU4wACMywAArSzoVTZaebOW9TKVz0E"
+    },
+    {
+      "filename": "tgseg_00002.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3BrFChGikiRl0b11uowts06FNBd9gACNCwAArSzoVSWbjcmwa9u0j0E"
+    },
+    {
+      "filename": "tgseg_00003.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3FrFChJGqVOswqvw5R-emMPEBJa8wACNSwAArSzoVSvEQtbbTSiMj0E"
+    },
+    {
+      "filename": "tgseg_00004.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3JrFChL7L3QKcYcdm8KWoYN6VYxwwACNiwAArSzoVR4bZK4mlWkNT0E"
+    }
+  ]
 }
