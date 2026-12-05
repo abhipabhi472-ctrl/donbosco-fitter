@@ -1,3 +1,294 @@
 {
-  "segments": []
+  "segments": [
+    {
+      "filename": "tgseg_00000.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3drFEnBaws5iRNIn5PmHDiifm36VgACbiwAArSzoVQpP4CWvhGTWj0E"
+    },
+    {
+      "filename": "tgseg_00001.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3hrFEnFRLAYCQUJXp6VRtJcDPE5pgACbywAArSzoVRkNiTtgYZowj0E"
+    },
+    {
+      "filename": "tgseg_00002.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3lrFEnIrS4r2BHExFwOzdUjvBRFCQACcCwAArSzoVQExJzwLV5WFz0E"
+    },
+    {
+      "filename": "tgseg_00003.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3prFEnLrb80giTv0pvN7Itp_6opJAACcSwAArSzoVRFEs2Q3ndOhD0E"
+    },
+    {
+      "filename": "tgseg_00004.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3trFEnOoCaZohK71ydKkm-e3bErjwACciwAArSzoVS6AgH3Q4s32z0E"
+    },
+    {
+      "filename": "tgseg_00005.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB3xrFEnR_Qrl1hVh3jX4rIuXK12FYwACcywAArSzoVTUKSiX1bTbOj0E"
+    },
+    {
+      "filename": "tgseg_00006.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB31rFEnTz5GOkRZ0FehqeK7DLrh2lgACdCwAArSzoVQxXlR5iVK1ZD0E"
+    },
+    {
+      "filename": "tgseg_00007.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB35rFEnWFmRZfb51WnhbrHc61-iHxwACdSwAArSzoVRiN0CQ43YlXD0E"
+    },
+    {
+      "filename": "tgseg_00008.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB39rFEnZLH4NTTOjcNch66_0jfekUAACdiwAArSzoVSqQqjH5zHbgT0E"
+    },
+    {
+      "filename": "tgseg_00009.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4BrFEnc3NXFHyMZizmxhpwVw7Jm3gACdywAArSzoVQHVbR6Cb9-uz0E"
+    },
+    {
+      "filename": "tgseg_00010.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4FrFEnfOLFgWdO_KsKE2xasV1AJRAACeCwAArSzoVQN50C9-vucgz0E"
+    },
+    {
+      "filename": "tgseg_00011.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4JrFEni_Q9-fa318wHcu2TGXSS7_wACeSwAArSzoVSv6-2iBjOFmz0E"
+    },
+    {
+      "filename": "tgseg_00012.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4NrFEnkSyRn6GSVYOhU2R4BeUF9JgACeiwAArSzoVSH0IyZctMutD0E"
+    },
+    {
+      "filename": "tgseg_00013.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4RrFEno1OQAAd3ZiEHx7PMaznbaXIkAAnssAAK0s6FUuxV3MymJfWM9BA"
+    },
+    {
+      "filename": "tgseg_00014.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4VrFEnrq6KfwyMh_vd5WYGl5ZsHzwACfCwAArSzoVR4Sr0cyRsI7T0E"
+    },
+    {
+      "filename": "tgseg_00015.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4ZrFEnuRuLw1eUITxW9npvaZuKDPwACfSwAArSzoVTwXwWunns0RT0E"
+    },
+    {
+      "filename": "tgseg_00016.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4drFEnxAhMtMHvt-p--oUw4I25UkgACfiwAArSzoVSLodgKPAzS-z0E"
+    },
+    {
+      "filename": "tgseg_00017.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4hrFEn06Xgj-ztiUg_-DdDD9qgGRwACfywAArSzoVQyAU-6Ra5vaj0E"
+    },
+    {
+      "filename": "tgseg_00018.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4lrFEn3f5zwceOUMSMKWRJIC-XUUgACgCwAArSzoVRtT3G0pMkh9T0E"
+    },
+    {
+      "filename": "tgseg_00019.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4prFEn5x-hnkrWlVdZya4yZZiZcpQACgSwAArSzoVTaJo4Rux47Pz0E"
+    },
+    {
+      "filename": "tgseg_00020.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4trFEoAAe3cpJj2flBYC7aQERpPfrYAAoIsAAK0s6FUcZ07XtpYqtg9BA"
+    },
+    {
+      "filename": "tgseg_00021.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB4xrFEoD8jL9lK9y4rDrM7kBcISn6QACgywAArSzoVQs1PutVnDEkT0E"
+    },
+    {
+      "filename": "tgseg_00022.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB41rFEoGkn91D8SD1QjE7GqDwmBvAgAChCwAArSzoVQmOgzCwtgmCz0E"
+    },
+    {
+      "filename": "tgseg_00023.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB45rFEoJxhw9CvHS8igCW0aBPwIM0QAChSwAArSzoVRKH6iIk737az0E"
+    },
+    {
+      "filename": "tgseg_00024.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB49rFEoMPycz71FSN-5ghK8NyiDLwwAChiwAArSzoVRsQsQgEYg8eD0E"
+    },
+    {
+      "filename": "tgseg_00025.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5BrFEoPEpXycj1pHvHlMNQd78UZ5AAChywAArSzoVTn9aP3jBxrgT0E"
+    },
+    {
+      "filename": "tgseg_00026.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5FrFEoSAx4-KSdsTjkFds8bLXO1CQACiCwAArSzoVQUNiXcWTwGDT0E"
+    },
+    {
+      "filename": "tgseg_00027.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5JrFEoVbYjCKMY4RJIV57yWYPaWegACiSwAArSzoVQjE0WEM_-qyz0E"
+    },
+    {
+      "filename": "tgseg_00028.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5NrFEoYtYoETlf7545XZicbjqy2ZQACiiwAArSzoVSzVcBnS9qNwj0E"
+    },
+    {
+      "filename": "tgseg_00029.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5RrFEobn5YjiPexSNxpI2-HWNVReAACiywAArSzoVSF5lgAAfZvmXI9BA"
+    },
+    {
+      "filename": "tgseg_00030.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5VrFEoeGSftE-zvUKjQgKWRjvH-gQACjCwAArSzoVTOTDejA4lTkD0E"
+    },
+    {
+      "filename": "tgseg_00031.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5ZrFEoh8IOfdRMO0KLjyhKLUivhFQACjSwAArSzoVQ_SGGz7GPrZD0E"
+    },
+    {
+      "filename": "tgseg_00032.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5drFEokO68tbei5xqILyyN14QGjAgACjiwAArSzoVTomsvhnS28-D0E"
+    },
+    {
+      "filename": "tgseg_00033.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5hrFEonfJgEg3pYo_RhnR4tMgyzrgACjywAArSzoVRpBH0PUgnMKz0E"
+    },
+    {
+      "filename": "tgseg_00034.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5lrFEoqC6RXozPqqjIFqheYTtUVpAACkCwAArSzoVQKHi8AAX_C0XQ9BA"
+    },
+    {
+      "filename": "tgseg_00035.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5prFEotKSBHU6Srn-GGbkC0WNeCsAACkSwAArSzoVTn8KKb1qrXjj0E"
+    },
+    {
+      "filename": "tgseg_00036.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5trFEowizz5l8C7LLGKnDDePnxAVAACkiwAArSzoVThV2tJCt4o_z0E"
+    },
+    {
+      "filename": "tgseg_00037.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB5xrFEozxgABVfmJk-LEQbPFiM3Q1mwAApMsAAK0s6FUjgM1jtQMjrw9BA"
+    },
+    {
+      "filename": "tgseg_00038.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB51rFEo2OTulJIDiDjToO_2rLFGfcwAClCwAArSzoVTPmZaysW6ILj0E"
+    },
+    {
+      "filename": "tgseg_00039.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB55rFEo4wHSRb04K_hZqPK6180dw3wAClSwAArSzoVRgQBgMfI3Y8D0E"
+    },
+    {
+      "filename": "tgseg_00040.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB59rFEo_l1HxjuANcXxFOTv8g7FbUAACliwAArSzoVQZiFk4yo9HvT0E"
+    },
+    {
+      "filename": "tgseg_00041.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6BrFEpCeFLUDvPip5Fy2LMUUyvl4wAClywAArSzoVSstBVOKf8CYD0E"
+    },
+    {
+      "filename": "tgseg_00042.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6FrFEpFllvbgvpUmy1RHLyDzpGBVQACmCwAArSzoVQLF_y5mUs2IT0E"
+    },
+    {
+      "filename": "tgseg_00043.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6JrFEpIF2RjI37BX7Yje3dG0_bd_gACmSwAArSzoVToQct6KK2NUT0E"
+    },
+    {
+      "filename": "tgseg_00044.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6NrFEpLa-qf0zCm2RqkbuBf_15iUAACmiwAArSzoVRWp16WYy0bPj0E"
+    },
+    {
+      "filename": "tgseg_00045.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6RrFEpOV1l1vyQbHu0bR8G7g0wilAACmywAArSzoVR59xdSWfC14z0E"
+    },
+    {
+      "filename": "tgseg_00046.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6VrFEpRjGoy1iRuMAt7eOOpwmqBkwACnCwAArSzoVT6ofLEeow9QT0E"
+    },
+    {
+      "filename": "tgseg_00047.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6ZrFEpUI8zjZavkgaB_-Ho6yeCgbwACnSwAArSzoVRBDdsglPCsiT0E"
+    },
+    {
+      "filename": "tgseg_00048.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6drFEpXHEeEJlPtScZWAAE9evqzZTwAAp4sAAK0s6FUZKUWT0QB2WE9BA"
+    },
+    {
+      "filename": "tgseg_00049.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6hrFEpaiULf62ukomIiX0QjzWLyAAOfLAACtLOhVFZHP7em4YQfPQQ"
+    },
+    {
+      "filename": "tgseg_00050.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6lrFEpdRvIUouBfx1Isf6rTAt41HQACoCwAArSzoVSw43oPWUiY6T0E"
+    },
+    {
+      "filename": "tgseg_00051.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6prFEpgtQinOk52d1NXJdG-avY6lgACoSwAArSzoVSJYZLjN6W_bj0E"
+    },
+    {
+      "filename": "tgseg_00052.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6trFEpjyxOVR0wY_tzza6P1iNes8gACoiwAArSzoVQ2mM-ztsNBMD0E"
+    },
+    {
+      "filename": "tgseg_00053.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB6xrFEpmGvSOn_WRxkV1VTou0enDqwACoywAArSzoVTqKLrcDlB7Pz0E"
+    },
+    {
+      "filename": "tgseg_00054.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB61rFEpphG-tMfln4cLplJD_TaZ5KwACpCwAArSzoVSDak60LIGVyD0E"
+    },
+    {
+      "filename": "tgseg_00055.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB65rFEpsGx-qsS95vBj0oiMckTMBgQACpSwAArSzoVRLoTioYeHpDD0E"
+    },
+    {
+      "filename": "tgseg_00056.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB69rFEpur1PYa4nzHD9NVvUDRtNzkwACpiwAArSzoVSXMXIiSJOQ8T0E"
+    },
+    {
+      "filename": "tgseg_00057.ts",
+      "duration": 4.0,
+      "tg_file_id": "BQACAgUAAyEGAAMBVfyJ0AACB7BrFEpwRpKwINCzaGewZ8J9N0lG4gACpywAArSzoVS-szmOk2zcMj0E"
+    }
+  ]
 }
